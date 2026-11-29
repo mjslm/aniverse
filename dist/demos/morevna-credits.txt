@@ -1,0 +1,49 @@
+Morevna Episode 3 — AniVerse offline demo
+Copyright: Morevna Project and the credited contributors.
+Creator and original credits: https://morevnaproject.org/anime/episode-3/
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+This is a 30-second excerpt (01:30–02:00) of Morevna Episode 3.0.2
+(English), not a full episode and not footage from another anime.
+AniVerse edits: excerpt selection, resize to 640x360, MP4/H.264/AAC
+transcoding and a derived poster frame.
+The excerpt and derived poster are distributed
+under CC BY-SA 4.0. No endorsement by Morevna Project is implied.
+The license applies to these media assets, not to unrelated app code.
+
+Written and directed by Konstantin Dmitriev.
+Lead artist: Anastasia Mayzhegisheva.
+Creative consultant: Nikolai Mamashev.
+Animation: Konstantin Dmitriev, Stas Kholodilin, Anastasia Mayzhegisheva.
+Frame-by-frame animation: Anna Erogova, Kseniya Popova.
+Assistant animation: Denis Kholodilin, Van Chatto.
+Coloring: Mikhail Baklanov, Tamara Khudjakova, Anastasia Popova,
+Anna Erogova, Viktorija Popova, Jurij Molodyh.
+Sound design: Konstantin Dmitriev and Sergey Efremov (Strategic Music).
+Cast: Duffy Weber, Marielena Alcaraz.
+Production sound mix: Alexander Filchenko and Konstantin Dmitriev.
+Additional creator, soundtrack, and sound-effect credits are retained
+by reference at the original credits link above.
+
+Original soundtrack credits supplied with the source film:
+Dark Passage — Mattias Westlund (CC BY 3.0)
+Nerves — Kevin MacLeod / incompetech.com (CC BY 3.0)
+Drifting — The Vegetarians (CC BY-SA 3.0)
+Sister Rosa — Radio Nowhere (CC BY-SA 3.0)
+Blue — Geigermeister (CC BY-SA 3.0)
+Memories — Deadly Past (CC BY 3.0)
+Little Girl With Dark Hair — Grégoire Lourme (CC BY-SA 3.0,
+with special permission as described by the original creator)
+Young — Other Noises (CC BY-SA 3.0)
+The End of Mankind — Per Kiilstofte (CC BY 4.0)
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by/4.0/
+
+Source mirror:
+https://commons.wikimedia.org/wiki/File:Morevna_Episode_3.0.2_(English).webm
+The mirror's license field differs from the creator's page; AniVerse
+follows the creator's CC BY-SA 4.0 license.
+Original source SHA-256:
+a2ab98462b2385144547b83805503d25adb4a0d20496584356884216d9a965d0

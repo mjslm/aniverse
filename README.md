@@ -28,6 +28,31 @@ Open [localhost:3000](http://localhost:3000) or the address printed in the termi
 
 Search for **demon** as a guest to see title suggestions. Sign in to save an anime to your **Watchlist**. The VIP subscription flow is a free demo.
 
+### Morevna offline demo
+
+Search **Morevna**, open **Episode 3 — 30-second demo**, then tap **Download**.
+The clip saves in **My Library → Downloaded** on that browser and device; no
+manual video source is needed. Try **Play Offline** after the download finishes.
+
+This is a real animated excerpt (01:30–02:00) from **Morevna Episode 3.0.2
+(English)**, credited to **Morevna Project**, not a full episode. It has its own
+catalog title. The existing anime titles retain their matching online previews.
+
+The clip and the derived poster use **CC BY-SA 4.0**.
+The player's **Credits & license** button links to the original work, license,
+and an offline credits file. See [the creator's permission and credits](https://morevnaproject.org/anime/episode-3/),
+[license terms](https://creativecommons.org/licenses/by-sa/4.0/), and
+[retained attribution](dist/demos/morevna-credits.txt). This media license does
+not change the license of unrelated application code.
+
+Builds prepare and bundle the excerpt with `ffmpeg-static` (a build-only
+dependency). The first build downloads the pinned 138 MB source from Wikimedia,
+verifies its SHA-256, then creates a 30-second 360p H.264/AAC MP4 and poster.
+Internet access is required during that preparation; no third-party media
+request is needed when visitors play or download the deployed demo. Generated
+media and the source cache stay out of Git. A changed or unavailable source
+fails the build rather than publishing unverified footage.
+
 ### Offline playback
 
 With the episode auto-save update, place your demo MP4s in `dist/videos/` using these names:

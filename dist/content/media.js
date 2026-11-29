@@ -1,3 +1,4 @@
+import { morevnaDemo } from './morevna.js';
 import { buildPreviewMedia } from '../modules/preview-source.js';
 
 // Your own authorized video sources override the title preview for matching episodes.
@@ -14,7 +15,7 @@ export const localEpisodeFiles = {
   "aot:season-1:1": "./videos/attack-on-titan-s1e1.mp4",
   "jjk:season-1:1": "./videos/jujutsu-kaisen-s1e1.mp4",
 };
-export const media = { ...buildPreviewMedia(), ...customMedia };
+export const media = { ...buildPreviewMedia(), [morevnaDemo.key]: morevnaDemo, ...customMedia };
 
 // Example key: "aot:s4p3:29".
 // Example value: { url: "https://your-cdn.example/episode-29.mp4", quality: "1080p", audio: "ja", subtitles: [{ label: "English", language: "en", url: "https://your-cdn.example/episode-29.vtt" }] }.
