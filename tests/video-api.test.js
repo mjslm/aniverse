@@ -12,11 +12,11 @@ import { orderedEpisodes, episodeKey, seasonFor } from "../dist/modules/catalog.
 import videosAPI from "../api/videos.js";
 import healthAPI from "../api/health.js";
 const expectedEpisodes = catalog.reduce((sum, anime) => sum + anime.episodes, 0);
-test("every catalog slot maps to the matching anime official preview and never an unrelated demo", () => {
+test("existing anime slots retain their own official preview and never an unrelated demo", () => {
   const keys = catalog.flatMap((anime) => orderedEpisodes(anime).map((episode) => episodeKey(anime.id, episode.seasonId, episode.number)));
   assert.equal(keys.length, expectedEpisodes);
   assert.equal(Object.keys(media).length, keys.length);
-  for (const key of keys) {
+  for (const key of keys.filter((key) => key.split(":")[0] !== "morevna")) {
     const source = media[key];
     assert.equal(source.key, key);
     assert.equal(source.animeId, key.split(":")[0]);
@@ -29,9 +29,9 @@ test("every catalog slot maps to the matching anime official preview and never a
   }
 });
 test("all 13 title previews retain verified publisher attribution and unique video IDs", () => {
-  assert.equal(Object.keys(titlePreviews).length, catalog.length);
-  assert.equal(new Set(Object.values(titlePreviews).map((clip) => clip.videoId)).size, catalog.length);
-  for (const a of catalog) {
+  assert.equal(Object.keys(titlePreviews).length, catalog.filter((a) => a.id !== "morevna").length);
+  assert.equal(new Set(Object.values(titlePreviews).map((clip) => clip.videoId)).size, Object.keys(titlePreviews).length);
+  for (const a of catalog.filter((a) => a.id !== "morevna")) {
     const clip = titlePreviews[a.id];
     assert(clip.publisher && clip.publisherURL && clip.verifiedAt);
     assert.equal(a.trailer, "https://www.youtube.com/watch?v=" + clip.videoId);
@@ -103,7 +103,7 @@ test("health API reports title previews without requiring an API key", async () 
   assert.equal(body.apiKeyRequired, false);
   assert.equal(body.demoMode, false);
   assert.equal(body.previewMode, true);
-  assert.equal(body.previewTitles, catalog.length);
+  assert.equal(body.previewTitles, Object.keys(titlePreviews).length);
   assert.equal(body.episodeCount, expectedEpisodes);
 });
 test("the player client consumes the real API response and falls back safely on errors", async () => {

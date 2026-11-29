@@ -12,3 +12,8 @@ dist/vendor/react-ui.js*
 
 /app.config.json
 /dist/config.js
+
+# Reproducible licensed demo output (prepared by the build).
+.cache/aniverse-demo/
+dist/demos/*.mp4
+dist/assets/morevna-demo.jpg

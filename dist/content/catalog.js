@@ -2192,5 +2192,57 @@ export const catalog = [
     "cast": [],
     "trailer": "https://www.youtube.com/watch?v=mbipKR7pKjg",
     "related": []
+  },
+  {
+    "id": "morevna",
+    "title": "Morevna — Offline Demo",
+    "short": "Morevna",
+    "genre": "Sci-Fi • Fantasy",
+    "tags": [
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "studio": "Morevna Project",
+    "rating": 0,
+    "episodes": 1,
+    "year": 2016,
+    "status": "Demo",
+    "image": "morevna-demo.jpg",
+    "home": "morevna-demo.jpg",
+    "watch": "morevna-demo.jpg",
+    "description": "A 30-second excerpt from Morevna Episode 3.0.2 (English), an independent sci-fi anime inspired by Russian folklore. This licensed demo contains real animated scenes and supports offline download. Credits: Morevna Project. CC BY-SA 4.0.",
+    "aliases": [
+      "Marya Morevna",
+      "Morevna Project",
+      "Offline demo"
+    ],
+    "audio": [
+      "en"
+    ],
+    "type": "Demo clip",
+    "ageRating": "Not rated",
+    "addedAt": "2026-11-29T00:00:00Z",
+    "seasons": [
+      {
+        "id": "demo",
+        "number": 1,
+        "name": "Licensed demo",
+        "episodes": [
+          {
+            "number": 3,
+            "title": "Episode 3 — 30-second demo",
+            "image": "morevna-demo.jpg",
+            "description": "Excerpt 01:30–02:00 from Morevna Episode 3.0.2 (English). Edited for AniVerse; CC BY-SA 4.0. This is a short demo, not the full episode.",
+            "duration": 30
+          }
+        ]
+      }
+    ],
+    "defaultSeason": "demo",
+    "featured": false,
+    "trending": false,
+    "seasonal": false,
+    "cast": [],
+    "related": []
   }
 ];

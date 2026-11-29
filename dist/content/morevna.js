@@ -1,0 +1,21 @@
+// A licensed excerpt has its own catalog entry; it never replaces another anime.
+export const morevnaDemo = {
+  key: "morevna:demo:3",
+  animeId: "morevna",
+  provider: "direct",
+  kind: "licensed-excerpt",
+  demo: true,
+  preview: false,
+  url: "./demos/morevna-episode-3-demo.mp4",
+  title: "Morevna Episode 3 — 30-second demo",
+  duration: 30,
+  excerptStart: 90,
+  audio: "en",
+  quality: "360p",
+  credit: "Morevna Project",
+  creditUrl: "https://morevnaproject.org/anime/episode-3/",
+  license: "CC BY-SA 4.0",
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+  creditsFile: "./demos/morevna-credits.txt",
+  subtitles: [],
+};
